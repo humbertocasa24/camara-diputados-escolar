@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123b5b"><title>Cámara de Diputados | I Legislatura Estudiantil</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <a href="#inicio" class="brand"><img src="assets/logo-camara.png" alt="Logotipo de la Cámara de Diputados"></a>
+  <button id="menuBtn" class="menuBtn" aria-label="Abrir menú">☰</button>
+  <nav id="nav"><a href="#inicio">Inicio</a><a href="#organizacion">Organización</a><a href="#iniciativas">Iniciativas</a><a href="#resultados">Resultados</a><a href="#acceso">Accesos</a></nav>
+</header>
+<main>
+<section class="hero" id="inicio"><div><small>I LEGISLATURA ESTUDIANTIL</small><h1>La voz de todos.<br><em>El futuro de México.</em></h1><p>Un espacio para proponer, dialogar y participar en decisiones colectivas.</p><a class="btn white" href="#acceso">Ingresar al sistema</a></div><img src="assets/logo-camara.png" alt="" class="heroLogo"></section>
+<section class="section" id="organizacion"><small class="kicker">VIDA LEGISLATIVA</small><h2>Una cámara, <em>muchas voces.</em></h2><div class="tiles"><article><b>01</b><h3>Partidos políticos</h3><p>Representaciones y grupos parlamentarios.</p></article><article><b>02</b><h3>Diputados</h3><p>Registro, identificación y participación.</p></article><article><b>03</b><h3>Mesa Directiva</h3><p>Presidencia y Secretaría de la Cámara.</p></article></div></section>
+<section class="section tint" id="iniciativas"><small class="kicker">TRABAJO LEGISLATIVO</small><h2>Iniciativas <em>y votaciones</em></h2><p>Los integrantes pueden presentar iniciativas. La Presidencia, la Secretaría o el Administrador General pueden habilitar una iniciativa para votación. Solo diputados presentes y habilitados emiten un voto.</p><div class="pills"><span>A FAVOR</span><span>EN CONTRA</span><span>ABSTENCIÓN</span></div></section>
+<section class="section" id="resultados"><small class="kicker">TRANSPARENCIA</small><h2>Resultados <em>y actas</em></h2><p>Después del cierre y publicación, se podrán consultar los totales o el registro nominal de votos, además de asistencia y actas imprimibles.</p></section>
+<section class="section access" id="acceso"><small class="kicker">PLATAFORMA ESCOLAR</small><h2>Selecciona tu <em>acceso</em></h2><div class="tiles"><article><h3>Administrador general</h3><p>Gestiona partidos, diputados, cargos, sesiones y permisos.</p><button class="btn" onclick="showPanel('admin')">Entrar a administración</button></article><article><h3>Diputado</h3><p>Acceso personal mediante número de diputado y PIN.</p><button class="btn" onclick="showPanel('deputy')">Entrar como diputado</button></article></div>
+<div id="adminPanel" class="panel hidden"><h3>Panel de administración · demostración</h3><p class="notice">Esta vista es una demostración local. No autentica usuarios ni guarda datos en un servidor.</p><div class="formgrid"><label>Nombre del partido<input id="partyName" placeholder="Ej. Partido Unido Nacional"></label><label>Siglas<input id="partyCode" placeholder="PUN"></label></div><button class="btn" onclick="addParty()">Agregar partido</button><h4>Partidos registrados</h4><div id="partyList"></div><hr><div class="formgrid"><label>Nombre del diputado<input id="depName" placeholder="Nombre completo"></label><label>Número de diputado<input id="depNumber" placeholder="Ej. D-001"></label><label>Partido<select id="depParty"></select></label><label>PIN inicial<input id="depPin" placeholder="Asignar PIN"></label></div><button class="btn" onclick="addDeputy()">Registrar diputado</button><h4>Diputados registrados</h4><div id="deputyList"></div><p class="notice">Eliminar se implementa como desactivación para conservar las actas y el historial. La eliminación definitiva debe reservarse para registros sin actividad histórica.</p></div>
+<div id="deputyPanel" class="panel hidden"><h3>Acceso de diputado · demostración</h3><div class="formgrid"><label>Número de diputado<input id="loginNumber" placeholder="D-001"></label><label>PIN<input id="loginPin" type="password" placeholder="PIN"></label></div><button class="btn" onclick="deputyLogin()">Ingresar</button><p id="loginMessage"></p></div>
+</section>
+</main>
+<footer><img src="assets/logo-camara.png" alt=""><span>Cámara de Diputados · I Legislatura Estudiantil</span></footer>
+<script src="assets/app.js"></script>
+</body></html>
